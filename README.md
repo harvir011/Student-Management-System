@@ -34,7 +34,7 @@ A full-stack **Student Dashboard** web application built with **Node.js, Express
 ### Database
 
 * MongoDB Atlas
-* Mongoose
+* Mongoose 
 
 ---
 
